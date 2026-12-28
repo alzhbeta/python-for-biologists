@@ -1,0 +1,3 @@
+cat dog elephant mouse rat robot
+(rat,(cat,dog),(elephant,(mouse,robot)));
+(rat,(cat,elephant),(dog,(mouse,robot)));

@@ -1,0 +1,4 @@
+cat dog elephant ostrich mouse robot rat
+01xxx00
+x11xx00
+111x00x

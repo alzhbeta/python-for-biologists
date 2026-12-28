@@ -1,0 +1,9 @@
+(((ostrich,cat)rat,mouse)dog,elephant)robot;
+>ostrich
+AT--G
+>cat
+AC-CG
+>mouse
+ATGCG
+>elephant
+G-GCG

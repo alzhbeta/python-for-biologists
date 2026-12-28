@@ -1,0 +1,5 @@
+(cat:47,dog:42);
+dog cat
+
+(dog:42,cat:33):10;
+cat dog

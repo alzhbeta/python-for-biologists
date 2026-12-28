@@ -1,0 +1,2 @@
+6
+(lobster,(cat,dog),(cattle,(yak,zebra)));
